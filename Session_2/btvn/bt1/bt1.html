@@ -1,0 +1,22 @@
+<!DOCTYPE html> <!-- Khai báo tài liệu chuẩn HTML5 -->
+<html> <!-- Thẻ gốc bao bọc toàn bộ trang web -->
+<head> <!-- Phần đầu trang chứa thông tin cấu hình -->
+    <meta charset="utf-8"> <!-- Khai báo bảng mã UTF-8 để hiển thị tiếng Việt có dấu -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"> <!-- Cấu hình chế độ tương thích cho trình duyệt IE cũ -->
+    <title></title> <!-- Tiêu đề của tab trình duyệt (hiện đang để trống) -->
+    <link rel="stylesheet" href=""> <!-- Liên kết tới file CSS bên ngoài (hiện chưa gắn đường dẫn) -->
+
+</head> <!-- Kết thúc phần đầu trang -->
+<body> <!-- Phần nội dung hiển thị của trang web -->
+    <p id="kq">ket qua la</p> <!-- Thẻ đoạn văn có id="kq", nội dung ban đầu là "ket qua la" -->
+
+<script type="text/javascript"> // Bắt đầu vùng viết mã JavaScript
+    var a = "Hello"; // Khai báo biến a lưu chuỗi "Hello"
+    var b = "World!"; // Khai báo biến b lưu chuỗi "World!"
+    var c = a + " " + b; // Nối chuỗi a, dấu cách và chuỗi b thành "Hello World!" lưu vào c
+    // alert(c); // (Đã ẩn) Hiện hộp thoại thông báo chứa giá trị biến c
+    // document.write(c); // (Đã ẩn) Ghi trực tiếp giá trị biến c ra trang web
+    document.getElementById('kq').innerHTML=c; // Tìm thẻ có id="kq" và thay nội dung thành biến c
+</script> <!-- Kết thúc vùng JavaScript -->
+</body> <!-- Kết thúc phần thân trang web -->
+</html> <!-- Kết thúc tài liệu HTML -->

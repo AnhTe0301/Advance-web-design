@@ -1,0 +1,38 @@
+<!DOCTYPE html> <!-- Khai báo tài liệu chuẩn HTML5 -->
+<html> <!-- Thẻ gốc bao bọc toàn bộ trang web -->
+<body> <!-- Phần nội dung hiển thị của trang web -->
+    <style type="text/css"> /* Bắt đầu vùng CSS định dạng giao diện */
+        .square1{ /* Class định dạng ô vuông màu xám (hàng chẵn) */
+            height: 20px; /* Chiều cao ô vuông là 20px */
+            width: 20px; /* Chiều rộng ô vuông là 20px */
+            float: left; /* Xếp các ô nằm ngang từ trái sang phải */
+            border: 1px solid gray; /* Viền dày 1px, nét liền, màu xám */
+            margin-left: 5px; /* Khoảng cách lề trái giữa các ô là 5px */
+            margin-bottom: 5px; /* Khoảng cách lề dưới giữa các hàng là 5px */
+            background: silver; /* Màu nền ô vuông là màu bạc (xám) */
+        }
+        .square2{ /* Class định dạng ô vuông màu đỏ (hàng lẻ) */
+            height: 20px; /* Chiều cao ô vuông là 20px */
+            width: 20px; /* Chiều rộng ô vuông là 20px */
+            float: left; /* Xếp các ô nằm ngang từ trái sang phải */
+            border: 1px solid gray; /* Viền dày 1px, nét liền, màu xám */
+            margin-left: 5px; /* Khoảng cách lề trái giữa các ô là 5px */
+            margin-bottom: 5px; /* Khoảng cách lề dưới giữa các hàng là 5px */
+            background: red; /* Màu nền ô vuông là màu đỏ */
+        }
+    </style> <!-- Kết thúc vùng CSS -->
+
+    <script> // Bắt đầu vùng mã JavaScript
+        for(var i = 0; i <= 5; i++){ // Vòng lặp ngoài: tạo 6 hàng (i từ 0 đến 5)
+            for(var j = 0; j <= 10; j++){ // Vòng lặp trong: tạo 11 cột mỗi hàng (j từ 0 đến 10)
+                if(i % 2 == 0){ // Kiểm tra nếu chỉ số hàng i là số chẵn (0, 2, 4)
+                    document.write("<div class='square1'></div>"); // Ghi ra 1 ô vuông màu xám (square1)
+                }else{ // Ngược lại, nếu chỉ số hàng i là số lẻ (1, 3, 5)
+                    document.write("<div class='square2'></div>"); // Ghi ra 1 ô vuông màu đỏ (square2)
+                }
+            }
+            document.write("<div style='clear:both'></div>"); // Xóa float để xuống dòng sang hàng mới
+        }
+    </script> <!-- Kết thúc vùng JavaScript -->
+</body> <!-- Kết thúc phần thân trang web -->
+</html> <!-- Kết thúc tài liệu HTML -->

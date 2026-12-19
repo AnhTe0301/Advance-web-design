@@ -1,0 +1,25 @@
+<!DOCTYPE html> <!-- Khai báo tài liệu chuẩn HTML5 -->
+<html> <!-- Thẻ gốc bao bọc toàn bộ trang web -->
+<body> <!-- Phần nội dung hiển thị của trang web -->
+    <style> /* Bắt đầu vùng CSS định dạng giao diện */
+        .square{ /* Class định dạng từng ô vuông */
+            height: 20px; /* Chiều cao ô vuông là 20px */
+            width: 20px; /* Chiều rộng ô vuông là 20px */
+            float: left; /* Xếp các ô nằm ngang từ trái sang phải */
+            border: 1px solid gray; /* Viền dày 1px, nét liền, màu xám */
+            margin-left: 5px; /* Khoảng cách lề trái giữa các ô là 5px */
+            margin-bottom: 5px; /* Khoảng cách lề dưới giữa các hàng là 5px */
+            background: yellow; /* Màu nền ô vuông là màu vàng */
+        }
+    </style> <!-- Kết thúc vùng CSS -->
+
+    <script> // Bắt đầu vùng mã JavaScript
+        for(var i = 0; i < 5; i++){ // Vòng lặp ngoài: tạo 5 hàng (i từ 0 đến 4)
+            for(var j = 0; j < 10; j++){ // Vòng lặp trong: tạo 10 ô vuông mỗi hàng (j từ 0 đến 9)
+                document.write("<div class='square'></div>"); // Ghi ra 1 thẻ div có class square
+            }
+            document.write("<div style='clear:both'></div>"); // Xóa float để xuống dòng sang hàng mới
+        }
+    </script> <!-- Kết thúc vùng JavaScript -->
+</body> <!-- Kết thúc phần thân trang web -->
+</html> <!-- Kết thúc tài liệu HTML -->
